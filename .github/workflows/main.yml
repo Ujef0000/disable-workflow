@@ -1,0 +1,13 @@
+name: disable workflow
+
+on: 
+  push:
+    branches: [ main ]
+
+jobs:
+  disable:
+    runs-on: ubuntu-22.04
+
+    steps:
+      - name: Ujef workflow
+      run: echo "workflow disable and enable by ujef"
